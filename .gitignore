@@ -1,0 +1,59 @@
+# Python
+####################
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Environments
+####################
+# Virtual environment folders (the user specifically requested 'venv')
+venv/
+.venv/
+
+# Dependencies
+####################
+# Dependencies managed by package managers
+# e.g., pip-installed packages
+/lib/
+/local/
+
+# Distribution / Build
+####################
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.coverage
+
+# Tests
+####################
+# pytest cache
+.pytest_cache/
+
+# IDE and OS files
+####################
+# Editors: VSCode, PyCharm, Sublime, etc.
+.vscode/
+.idea/
+*~
+*.swp
+.DS_Store
+
+# Project-Specific Files (Based on the code structure)
+####################
+
+# Config file containing API key (from gemini_extractor.py, config.json)
+config.json
+
+# Temporary directories created for LaTeX rendering (from constructor.py, shared_modules.py)
+temp_final_build/
+temp_dir/
+
+# Output directories for generated PDFs and Excel files
+# (from constructor.py, constructor2.py, pdf_constructor.py, excel_exporter.py)
+pdf/
+model/
+*.xlsx
+*.csv

@@ -1,0 +1,12 @@
+# 1. Create a virtual environment and activate it
+python3 -m venv venv
+source venv/bin/activate
+
+# 2. Install all dependencies:
+pip install PyQt6 google-genai pandas openpyxl reportlab matplotlib Pillow
+
+# NOTE for PDF Generation: 
+# The PDF generation module (pdf_generator.py) uses Matplotlib to render
+# complex LaTeX math. This often requires a system-level LaTeX distribution
+# (like MiKTeX on Windows or TeX Live on Linux/Mac) with 'dvipng' installed.
+# If you run into errors saving the PDF, this is the most likely cause.
