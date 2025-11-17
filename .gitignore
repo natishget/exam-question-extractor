@@ -11,5 +11,7 @@ __pycache__/
 .idea/
 .vscode/
 
+
+
 # Config (optional, depends on security policy)
-# config.json
+config.json
