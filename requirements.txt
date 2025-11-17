@@ -1,0 +1,7 @@
+# Project dependencies (install into your virtualenv)
+# If one of the Google GenAI package names below does not exist for your Python version, keep the guard in
+# `core/gemini_extractor.py` so the app can still be imported.
+google-genai
+PyQt6
+pandas
+openpyxl
